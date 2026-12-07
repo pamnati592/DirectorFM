@@ -17,6 +17,8 @@ From the [latest release](https://github.com/robdmac/DirectorFM/releases/latest)
 | [DirectorFM-RegenerateFM-macOS.dmg](https://github.com/robdmac/DirectorFM/releases/latest/download/DirectorFM-RegenerateFM-macOS.dmg) | DirectorFM with [RegenerateFM](https://regenerate.fm), the Mac |
 | [DirectorFM-RegenerateFM-Windows-Linux.zip](https://github.com/robdmac/DirectorFM/releases/latest/download/DirectorFM-RegenerateFM-Windows-Linux.zip) | DirectorFM with RegenerateFM, Windows and Linux |
 
+**Already have RegenerateFM?** Download DirectorFM on its own and install it over the top; there's no need to uninstall anything. Your faces, key and settings are kept.
+
 Release candidates for testing are listed as pre-releases on the [releases page](https://github.com/robdmac/DirectorFM/releases).
 
 Needs Football Manager 27 on Steam (27.1.x).
@@ -35,7 +37,7 @@ DirectorFM keeps its decisions for each saved game in the game folder's `BepInEx
 
 ## With RegenerateFM
 
-DirectorFM and RegenerateFM use the same BepInEx install, so either can be installed first, or both at once with the combined download. Removing one with its installer keeps the other working.
+DirectorFM and RegenerateFM use the same BepInEx install. If you already have RegenerateFM, install DirectorFM on its own over the top: there's no need to uninstall RegenerateFM, and its faces, key and settings are kept. The combined download is for installing both at once. Removing one with its installer keeps the other working.
 
 ## Remove
 
