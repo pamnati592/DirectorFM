@@ -35,6 +35,10 @@ Then start a new career: on the manager profile screen, choose **Start as: Techn
 
 DirectorFM keeps its decisions for each saved game in the game folder's `BepInEx/director/save-state`. Keep that folder with your saves, and use local saves rather than Steam Cloud for DirectorFM careers.
 
+## Updates
+
+DirectorFM checks for a newer release once each time FM27 starts. When there is one, the board tells you in your inbox. Download it from the [releases page](https://github.com/robdmac/DirectorFM/releases) and install it over the old one with the game closed; your careers are kept.
+
 ## With RegenerateFM
 
 DirectorFM and RegenerateFM use the same BepInEx install. If you already have RegenerateFM, install DirectorFM on its own over the top: there's no need to uninstall RegenerateFM, and its faces, key and settings are kept. The combined download is for installing both at once. Removing one with its installer keeps the other working.
