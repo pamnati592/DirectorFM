@@ -21,7 +21,7 @@ From the [latest release](https://github.com/robdmac/DirectorFM/releases/latest)
 
 Release candidates for testing are listed as pre-releases on the [releases page](https://github.com/robdmac/DirectorFM/releases).
 
-Needs Football Manager 27 on Steam (27.1.x).
+Needs Football Manager 27 on Steam (27.2.0).
 
 ## Install
 
