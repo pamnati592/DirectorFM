@@ -1,8 +1,8 @@
 # DirectorFM
 
-A mod for Football Manager 27 that lets you play as the club's **Technical Director**, with an AI head coach.
+A mod for Football Manager 27 that lets you play as the club's **Director**, with an AI head coach.
 
-You run recruitment, transfers, contracts and the staff, and you hire and fire the head coach. He picks the team, trains it and manages the matches. FM27 has no Technical Director career; DirectorFM makes you one in the game's own data, so the board, the inbox and the club's staff deal with you as the director.
+You run recruitment, transfers, contracts and the staff, and you hire and fire the head coach. He picks the team, trains it and manages the matches. FM27 has no director's career; DirectorFM makes you one in the game's own data (FM's own screens call the job Technical Director), so the board, the inbox and the club's staff deal with you as the director.
 
 This repository hosts DirectorFM's releases.
 
@@ -21,7 +21,7 @@ From the [latest release](https://github.com/robdmac/DirectorFM/releases/latest)
 
 Release candidates for testing are listed as pre-releases on the [releases page](https://github.com/robdmac/DirectorFM/releases).
 
-Needs Football Manager 27 on Steam (27.2.0).
+Needs Football Manager 27 on Steam (27.2.1).
 
 ## Install
 
@@ -31,7 +31,7 @@ Needs Football Manager 27 on Steam (27.2.0).
 
 The first start after installing takes a few minutes longer while BepInEx prepares the game. Later starts are as quick as before.
 
-Then start a new career: on the manager profile screen, choose **Start as: Technical Director** before Start Game.
+Then start a new career: on the manager profile screen, choose **Start as: Director** before Start Game.
 
 DirectorFM keeps its decisions for each saved game in the game folder's `BepInEx/director/save-state`. Keep that folder with your saves, and use local saves rather than Steam Cloud for DirectorFM careers.
 
